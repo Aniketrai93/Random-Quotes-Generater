@@ -1,0 +1,99 @@
+body{
+    display: flex;
+    flex-direction: column;
+   
+ 
+}
+#new-quotes{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    
+}
+.Authorname{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px;
+   
+    
+}
+#quote{
+    height: 70px;
+    text-align: center;
+}
+#quote-author{
+    font-size: 15px;
+    width: 450px;
+    padding: 10px;
+    
+}
+#add-quote{
+    width: 550px;
+    font-size: 20px;
+    padding: 10px;
+  
+ 
+}
+.quoteContainer{
+    font-size: 20px;
+    border: 1px solid ;
+    border-radius: 30px ;
+    padding: 15px;
+    background-color:  rgb(224, 225, 225) ;  
+    margin-left: 15px;
+    margin-right: 15px;
+    
+   
+}
+button{
+    background-color: rgb(247, 171, 72);
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+#quote-text{
+   
+    font-size: 23px
+    
+}
+h3{
+    margin-bottom: 0%;
+}
+#Generate-quote{
+    width: 1110px;
+    height: 50px;
+    margin-top: 5px;
+     margin-left: 15px;
+     margin-right: 10px;
+}
+.Start{
+    text-align: center;
+    font-size: 35px;
+    
+}
+.Navbar {
+    background-color: #0f3057;
+    color: white;
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    border: 1px solid;
+   
+}
+.Container{
+margin: 50px;
+}
+#author{
+    text-align: right;
+
+}
+
+.logo{
+    margin-left: 60px;
+}
+.allQuotesButton{
+    margin-right: 60px;
+}

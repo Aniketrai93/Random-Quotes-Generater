@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="Navbar">
+            <h1 class="logo">techpaathshala</h1>
+            <button class="allQuotesButton">All Quotes</button>
+        </div>
+    </header>
+    <div class="Container">
+
+        <h1 class="Start">Let's Start Generating Quotes</h1>
+        
+        <div class="quoteContainer">
+            <h2 id="quote">Click the button for a random quote!</h2>
+            <p id="author"></p>
+        </div>
+    
+        <button id="Generate-quote">Generate Quote</button>
+
+
+        <div class="authorNameContainer" id="new-quotes">
+            <h3>Add a new quote</h3>
+            <input type="text" id="quote-text" placeholder="Enter your quote" />
+
+            <h3>Name</h3>
+            <span class="Authorname">
+                <input type="text" id="quote-author" placeholder="Author's name" />
+                <button id="add-quote">Add Quote</button>
+            </span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
